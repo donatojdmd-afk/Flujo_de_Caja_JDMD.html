@@ -1,8 +1,8 @@
-/* Flujo de Caja JDMD · service worker
+/* JDMD FINANCE · service worker
    - La app (index.html) se pide siempre a la red primero: así recibes cada actualización; si no hay internet, abre la última copia.
    - Librerías y fuentes: copia local, actualizada en segundo plano.
    - Tus datos (Supabase) nunca se guardan aquí. */
-const V = 'jdmd-v6';
+const V = 'jdmd-finance-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).catch(() => {})); });
 self.addEventListener('activate', e => {
